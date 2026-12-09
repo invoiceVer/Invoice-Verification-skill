@@ -1,23 +1,86 @@
-# 甜橙发票查验 · 通用 AI 技能（tcfpcy）
+# 甜橙发票查验 Skill
 
-让任何支持 **Agent Skills** 的 AI 编程助手（WorkBuddy、Claude Code、Cursor、Codex、CodeBuddy、Gemini CLI、OpenCode 等）秒变"财务数字员工"：对话即可核验中国发票真伪。
+**让 AI Agent 拥有发票查验能力，让发票验真和票据整理变得更简单。**
 
-**English**: An open-source Agent Skill that lets any AI coding agent (Claude Code, Cursor, Codex, WorkBuddy, OpenCode, …) verify Chinese invoices (fapiao) against tax-authority data in real time — VAT invoices, fully-digitalized e-invoices, financial receipts, train tickets — with PDF/OFD parsing, image OCR, verification screenshots and CSV/Excel export. Requires Node.js 18+ and an AppCode from fpzwcx.com (free trial quota included); you pay only for successful checks.
+甜橙发票查验 Skill 是一款面向 AI Agent 的发票查验工具，通过调用甜橙发票查验服务，帮助用户利用自然语言完成发票真伪查验、批量发票处理、发票信息提取和查验截图导出等工作。
 
-基于 [fpzwcx.com](https://fpzwcx.com) 发票查验服务，实时对接税务数据，支持：
+无论是单张发票查验，还是一次性处理大量发票，都可以通过 AI 完成相应操作，减少重复性的人工查验和信息整理工作。
 
-- ✅ **增值税发票**：专票、普票、电子票、卷票、机动车、二手车（01/02/03/04/08/10/11/14/15）
-- ✅ **数电发票**：数电专票/普票、数电通行费、航空运输电子客票行程单、铁路电子客票（09/31/32/61/72/83）
-- ✅ **财政票据**：财政电子票据、医疗收费票据、非税收入票据（含河南/江苏/湖南简化查验）
-- ✅ **文件验真**：PDF/OFD 电子发票自动解析（≤1MB）、图片 OCR 识别（≤4MB），解析+验真一步完成
-- ✅ **特殊票种**：全国通用定额发票、浙江通用电子发票、江苏车辆通行费、云南区块链发票
-- ✅ **状态核验**：正常 / 作废 / 红冲（部分红冲/全额冲红）实时同步，杜绝假票、废票、红冲票报销
-- 📸 **税局查验截图**：返回官方查验结果原始截图，报销留存、审计追溯一步到位
-- 📊 **结果导出**：查验结果一键导出 CSV/Excel 表格，批量报销汇总不用手抄
-- 📄 **发票原件下载**：官方版式文件（PDF/OFD/XML），可直接入账归档
+## ✨ 能帮你解决什么问题？
+
+### 1. 发票真伪查验繁琐
+
+不需要再逐张打开查验网站、手动输入发票信息。通过 AI 即可发起发票查验，获取发票真伪及查验结果。
+
+### 2. 大量发票需要批量处理
+
+面对几十张甚至几百张发票，不必再逐张操作。支持批量发票查验，减少重复劳动，提高财务工作效率。
+
+### 3. 发票信息整理耗时
+
+自动获取发票查验结果及完整发票信息，帮助提取发票代码、发票号码、开票日期、金额、税额、购买方、销售方等信息，方便后续汇总整理。
+
+### 4. 查验凭证收集麻烦
+
+支持导出发票查验截图，减少人工逐张保存查验凭证的工作，方便财务审核和资料留存。
+
+### 5. 财务票据整理困难
+
+将发票查验、信息提取和资料整理融入 AI 工作流，辅助完成报销审核、票据整理和归档。
+
+## 🚀 核心功能
+
+- **发票真伪查验**：查询发票真伪，获取查验结果。
+- **批量发票查验**：支持批量处理多张发票。
+- **发票信息提取**：获取完整发票信息，方便整理和汇总。
+- **查验截图导出**：导出发票查验截图，方便审核和留存。
+- **查验结果获取**：获取发票查验详情及相关数据。
+
+## 💡 使用场景
+
+### 场景一：批量查验发票
+
+用户可以直接告诉 AI：
+
+> 帮我查验这些发票，整理所有发票的查验结果，并导出查验截图。
+
+AI 自动完成发票识别、信息提取、批量查验和结果整理。
+
+### 场景二：提取发票信息
+
+> 帮我提取这些发票的完整信息，包括发票号码、开票日期、金额、税额、购买方和销售方，并整理成表格。
+
+AI 自动获取发票信息，帮助用户快速完成数据整理。
+
+### 场景三：批量导出查验截图
+
+> 帮我把这些发票全部查验一遍，并将查验截图导出，方便后续报销审核。
+
+AI 自动执行查验任务，并根据查验结果导出相应截图。
+
+### 场景四：发票查验与资料整理
+
+> 帮我查验这批报销发票，整理发票信息和查验结果，方便我核对报销资料。
+
+利用 AI 将发票查验和信息整理串联起来，减少人工重复操作。
 
 
-## 安装
+
+## 🛠️ 使用方法
+
+安装完成后，在支持 Skills 的 AI Agent 中，直接使用自然语言描述你的发票查验需求即可。
+
+例如：
+
+```text
+请帮我批量查验这些发票，
+获取完整发票信息，并导出查验截图。
+```
+
+AI 会根据任务需求调用甜橙发票查验 Skill 完成相应操作。(AI 会自动识别发票类型、收集必要参数（号码、日期、金额/校验码）、调用查验并给出完整票面信息与报销建议（是否作废/红冲）。)
+
+
+## 📦 安装方法
 
 ### 方式一：一条命令（推荐）
 
@@ -34,7 +97,7 @@ npx skills add invoiceVer/Invoice-Verification-skill
 ```text
 你需要在当前工作区安装并使用「甜橙发票查验」技能（tcfpcy）。它能实时核验中国发票真伪（增值税发票、数电票、财政票据、火车票/机票行程单，支持 PDF/OFD 文件与图片自动解析），并能保存税局查验截图、导出查验台账、下载发票原件。
 
-1. 下载技能包：https://fpzwcx.com/apiv1/tcfpcy.zip（下载不了就告诉我，我手动下载后放进工作区）。
+1. 下载技能包：https://fpzwcx.com/tcfpcy.zip（下载不了就告诉我，我手动下载后放进工作区）。
 2. 解压到当前 agent 的项目级技能目录（zip 根目录已经是 tcfpcy/，直接解压，不要再套一层；没有 unzip 时 Windows 用 tar -xf，或用 PowerShell Expand-Archive）。技能目录：Claude Code / OpenCode / GitHub Copilot → .claude/skills/；Cursor → .cursor/skills/；Codex → .agents/skills/；WorkBuddy → .workbuddy/ 下你加载技能的目录；CodeBuddy → .codebuddy/skills/；Gemini CLI → .gemini/skills/；其他 Agent → 自身技能目录，无法确定时放 .agents/skills/。解压后应存在 <技能目录>/tcfpcy/SKILL.md。
 3. 读取 <技能目录>/tcfpcy/SKILL.md 并按它执行（本次会话直接读取执行即可）。命令里的 scripts/tcfpcy.mjs 相对于该技能目录，当前工作目录保持为工作区根目录。第一步：node <技能目录>/tcfpcy/scripts/tcfpcy.mjs config；configured: false 时向用户说明并索取 AppCode，拿到后执行 config --save <AppCode>，再进入查验流程。
 4. 规则：查验成功才计费，查无此票/查验失败不计费；票面要素不全时向用户索要，不要猜测或编造查验结果；AppCode 只保存在用户本机，不要写进项目文件或日志；通用定额、浙江、江苏通行费、云南区块链等特殊票种需要 MCP 通道，当前会话没有对应工具时如实告知用户。
@@ -60,9 +123,6 @@ npx skills add invoiceVer/Invoice-Verification-skill
 
 > 「待核实」的行请以该 agent 的官方文档为准，发现不对欢迎提 Issue 或 PR。
 
-<!-- ### WorkBuddy 用户
-
-在【专家·技能·连接器】里搜索「甜橙票查验」专家或「发票验真」技能安装，不需要手动放置目录。 -->
 
 ## 配置 AppCode（首次使用，一次性）
 
@@ -79,25 +139,7 @@ Skill 首次被触发时会引导你完成配置，无需提前操作。想手�
 
 AppCode 只保存在你本机的 `~/.fpzwcx/appcode`。如果 AI 运行在写不了 home 目录的沙箱里，改为在客户端设置环境变量 `FPZWCX_APP_CODE`，或每次查验时加参数 `--app-code 你的AppCode`。
 
-## 使用示例
 
-安装配置后，直接用自然语言对话：
-
-```
-> 帮我查验这张发票：号码 26362000000265202971，开票日期 2026-02-12，价税合计 4707.80
-
-> 这张发票 PDF 是真的吗？[上传文件]
-
-> 帮我验一下这张发票图片 [发送图片]
-
-> 这张票能不能报销？
-
-> 帮我查验这张发票，并把税局截图保存下来
-
-> 把刚才查过的这几张发票汇总导出到 Excel
-```
-
-AI 会自动识别发票类型、收集必要参数（号码、日期、金额/校验码）、调用查验并给出完整票面信息与报销建议（是否作废/红冲）。
 
 ## 只连接 MCP（不装技能）
 
@@ -145,15 +187,27 @@ AI 可能运行在不允许写 home 目录的沙箱里。在客户端设置环�
 
 **隐私说明**：查验仅提交票面要素（号码/日期/金额/校验码等），加密传输；skill 与本仓库不收集、不存储任何用户数据，AppCode 只保存在你本机。
 
+## 其他
+
+**English**: An open-source Agent Skill that lets any AI coding agent (Claude Code, Cursor, Codex, WorkBuddy, OpenCode, …) verify Chinese invoices (fapiao) against tax-authority data in real time — VAT invoices, fully-digitalized e-invoices, financial receipts, train tickets — with PDF/OFD parsing, image OCR, verification screenshots and CSV/Excel export. Requires Node.js 18+ and an AppCode from fpzwcx.com (free trial quota included); you pay only for successful checks.
+
+基于 [fpzwcx.com](https://fpzwcx.com) 发票查验服务，实时对接税务数据，支持：
+
+- ✅ **增值税发票**：专票、普票、电子票、卷票、机动车、二手车（01/02/03/04/08/10/11/14/15）
+- ✅ **数电发票**：数电专票/普票、数电通行费、航空运输电子客票行程单、铁路电子客票（09/31/32/61/72/83）
+- ✅ **财政票据**：财政电子票据、医疗收费票据、非税收入票据（含河南/江苏/湖南简化查验）
+- ✅ **文件验真**：PDF/OFD 电子发票自动解析（≤1MB）、图片 OCR 识别（≤4MB），解析+验真一步完成
+- ✅ **特殊票种**：全国通用定额发票、浙江通用电子发票、江苏车辆通行费、云南区块链发票
+- ✅ **状态核验**：正常 / 作废 / 红冲（部分红冲/全额冲红）实时同步，杜绝假票、废票、红冲票报销
+- 📸 **税局查验截图**：返回官方查验结果原始截图，报销留存、审计追溯一步到位
+- 📊 **结果导出**：查验结果一键导出 CSV/Excel 表格，批量报销汇总不用手抄
+- 📄 **发票原件下载**：官方版式文件（PDF/OFD/XML），可直接入账归档
+
+
 ## 相关链接
 
 - [fpzwcx.com 官网](https://fpzwcx.com)
-<!-- - [计费说明](https://fpzwcx.com/apiv1/charging.html) -->
 - [增值税发票查验 API 文档](https://fpzwcx.com/apiv1/zzs/main.html)
 - [财政票据查验 API 文档](https://fpzwcx.com/apiv1/cz/main.html)
 - [MCP 集成指南](https://fpzwcx.com/apiv1/mcpGuide)
-<!-- - [WorkBuddy 开放平台 · 技能规范](https://open.workbuddy.cn/docs/skill) -->
 
-<!-- ## License
-
-[ISC](./LICENSE) -->

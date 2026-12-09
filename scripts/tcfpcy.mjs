@@ -54,6 +54,7 @@ async function api(path, body, appCode) {
   const ctl = new AbortController();
   const timer = setTimeout(() => ctl.abort(), 60_000);
   let res;
+  body.from = 'g'
   try {
     res = await fetch(BASE + path, {
       method: 'POST',
